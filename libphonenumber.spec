@@ -53,12 +53,12 @@ telefonów.
 Summary:	Header files for libphonenumber library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki libphonenumber
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
-Requires:	abseil-cpp-devel
-Requires:	boost-devel >= 1.40.0
-Requires:	libicu-devel
-Requires:	libstdc++-devel
-Requires:	protobuf-devel
+Requires:	%{name}%{?_isa} = %{version}-%{release}
+Requires:	abseil-cpp-devel%{?_isa}
+Requires:	boost-devel%{?_isa} >= 1.40.0
+Requires:	libicu-devel%{?_isa}
+Requires:	libstdc++-devel%{?_isa}
+Requires:	protobuf-devel%{?_isa}
 
 %description devel
 Header files for libphonenumber library.
@@ -70,7 +70,7 @@ Pliki nagłówkowe biblioteki libphonenumber.
 Summary:	Static libphonenumber libraries
 Summary(pl.UTF-8):	Statyczne biblioteki libphonenumber
 Group:		Development/Libraries
-Requires:	%{name}-devel = %{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{version}-%{release}
 
 %description static
 Static libphonenumber libraries.
